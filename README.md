@@ -77,41 +77,6 @@ Built with a **dark GitHub/VS Code-inspired theme**, CodeMap helps developers un
 
 ---
 
-## 🚀 Demo
-
-```
-┌─────────────────────────────────────────────────────────────────┐
-│  CodeMap                              [🔍] [🔄]                │
-├──────────────────────┬──────────────────────────────────────────┤
-│ Routes ▼ Functions ▼ │                                         │
-│ Imports ▼ Summary    │    📄 index.js                           │
-│                      │                                          │
-│ POST /generateImage2 │    ┌─────────────┐                      │
-│   ▸ f2pBodyParts     │    │ POST /gen.. │──────►│ f2pBodyParts │
-│     ▸ TranslateDna   │    └─────────────┘       └──────┬──────┘
-│   ▸ upFilePNG        │                               ▼       │
-│     ▸ getContainer   │                          ┌──────────┐  │
-│     ▸ getBlockBlob   │                          │TranslateD│  │
-│     ▸ uploadFile     │                          └──────────┘  │
-│                       │                               ▼       │
-│ POST /equip           │                          ┌──────────┐  │
-│   ▸ getTarray        │                          │getContainer│
-│   ▸ generateNewTitan │                          └──────────┘  │
-│   ▸ upFilePNG        │                               ▼       │
-│   ▸ upFileGLB        │                          ┌──────────┐  │
-│   ▸ bodyParts        │                          │getBlockBlob│
-│                      │                          └──────────┘  │
-│ [Layout: CoSE ▼]     │                               ▼       │
-│ [Line: 2] [Border: 2]│                          ┌──────────┐  │
-│ [🔍] [🏷️]            │                          │ uploadFile │
-│                      │                          └──────────┘  │
-│ Legend: █ Main █ Route █ Function █ Middleware █ Import █ Ext │
-│ Status: Analysis complete: index.js                             │
-└──────────────────────┴──────────────────────────────────────────┘
-```
-
----
-
 ## 📦 Installation
 
 ### Requirements
@@ -122,7 +87,7 @@ Built with a **dark GitHub/VS Code-inspired theme**, CodeMap helps developers un
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/codemap.git
+git clone https://github.com/wfp2002/codemap.git
 cd codemap
 
 # Install dependencies
@@ -409,19 +374,3 @@ SOFTWARE.
 - **Dagre** - Graph layout for hierarchical views
 
 ---
-
-## 📞 Support
-
-- **Issues**: [GitHub Issues](https://github.com/yourusername/codemap/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/codemap/discussions)
-- **Email**: your.email@example.com
-
----
-
-<p align="center">
-  Made with ❤️ for developers who want to understand their codebases better.
-</p>
-
-<p align="center">
-  <a href="#top">Back to top ↑</a>
-</p>
