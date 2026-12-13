@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/cytoscape/cytoscape.js/master/documentation/md/images/logo.png" alt="CodeMap Logo" width="120" height="120">
-</p>
-
 <h1 align="center">CodeMap</h1>
 
 <p align="center">
@@ -10,7 +6,6 @@
 
 <p align="center">
   <a href="#features">Features</a> •
-  <a href="#demo">Demo</a> •
   <a href="#installation">Installation</a> •
   <a href="#usage">Usage</a> •
   <a href="#architecture">Architecture</a> •
