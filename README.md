@@ -366,6 +366,6 @@ SOFTWARE.
 - **[Acorn](https://acornjs.org/)** - JavaScript parser
 - **[Acorn-Walk](https://github.com/acornjs/acorn-walk)** - AST walker
 - **[Express](https://expressjs.com/)** - Web framework
-- **Dagre** - Graph layout for hierarchical views
+- **[Dagre]** - Graph layout for hierarchical views
 
 ---
